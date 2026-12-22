@@ -1,16 +1,19 @@
-### Hi there 👋
+### Sora Ito（伊藤 空）
 
-<!--
-**sky2432/sky2432** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Webアプリケーションエンジニアです。TypeScript（Next.js）と Go を中心に、フロントエンドからバックエンドまで開発しています。Flutter でのアプリ開発も経験しています。
 
-Here are some ideas to get you started:
+**[ポートフォリオ](https://sora-ito-portfolio.pages.dev/)**（これまでの仕事と個人開発をまとめています） / [Qiita](https://qiita.com/sky2432)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**主な技術**
+
+- 言語: TypeScript / JavaScript / Go / PHP / Dart
+- フレームワーク: Next.js / React / Flutter / Laravel / Vue.js / Nuxt
+- DB・インフラ: MySQL / PostgreSQL / Supabase / Cloudflare / AWS / Docker
+
+**公開しているコード**
+
+- [one-uchiyama](https://github.com/sky2432/one-uchiyama): ラジオ番組「内山昂輝の1クール！」の検索サービス
+- [supabase-todo](https://github.com/sky2432/supabase-todo): Next.js と Supabase で作る Todo アプリ（[Qiita の解説記事](https://qiita.com/sky2432/items/188adf43917b85f62b74)）
+- [knip-demo](https://github.com/sky2432/knip-demo): 使われていないコードを見つけるツール knip のハンズオン
+
+現在の開発は非公開のリポジトリで進めています。
