@@ -10,11 +10,13 @@ Webアプリケーションエンジニアの伊藤 空（Sora Ito）です。Ty
 
 ### 主な技術
 
-<img src="./assets/tech/typescript.svg" alt="TypeScript" height="36">
-<img src="./assets/tech/nextjs.svg" alt="Next.js" height="36">
-<img src="./assets/tech/react.svg" alt="React" height="36">
-<img src="./assets/tech/go.svg" alt="Go" height="36">
-<img src="./assets/tech/flutter.svg" alt="Flutter" height="36">
-<img src="./assets/tech/supabase.svg" alt="Supabase" height="36">
+<p>
+  <img src="./assets/tech/typescript.svg" alt="TypeScript" height="36">
+  <img src="./assets/tech/nextjs.svg" alt="Next.js" height="36">
+  <img src="./assets/tech/react.svg" alt="React" height="36">
+  <img src="./assets/tech/go.svg" alt="Go" height="36">
+  <img src="./assets/tech/flutter.svg" alt="Flutter" height="36">
+  <img src="./assets/tech/supabase.svg" alt="Supabase" height="36">
+</p>
 
 すべての技術と習熟度は[ポートフォリオ](https://sora-ito-portfolio.pages.dev/)に載せています。
