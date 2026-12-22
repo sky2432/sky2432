@@ -1,6 +1,9 @@
-### Sora Ito（伊藤 空）
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-night.svg">
+  <img src="./assets/header-day.svg" alt="Sora Ito - Web Application Engineer" width="100%">
+</picture>
 
-Webアプリケーションエンジニアです。TypeScript（Next.js）と Go を中心に、フロントエンドからバックエンドまで開発しています。Flutter でのアプリ開発も経験しています。
+Webアプリケーションエンジニアの伊藤 空（Sora Ito）です。TypeScript（Next.js）と Go を中心に、フロントエンドからバックエンドまで開発しています。Flutter でのアプリ開発も経験しています。
 
 **[ポートフォリオ](https://sora-ito-portfolio.pages.dev/)**（これまでの仕事と個人開発をまとめています） / [Qiita](https://qiita.com/sky2432)
 
